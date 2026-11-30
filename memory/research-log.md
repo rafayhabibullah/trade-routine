@@ -8048,3 +8048,52 @@ Fri 11/27 pre-mkt (5:13 AM ET / 10:13 UTC Alpaca clock read `is_open=false`, `ne
 - **Market Open 9:30 AM ET:** Market Open Routine fires as separate scheduled task; Day Open Value recorded via Alpaca `last_equity` (Fri rollover = $100,518.06 expected); daily-loss cap trigger set ($100,518.06 × 0.97 ≈ $97,502.52); 2 trailing stops re-verified live & GTC; **Primary buy candidate decision Mon pre-mkt per separate research routine**; cushion-management focus continues.
 - **Mid-session + Close:** Mon 11/30 midday + close routines fire as separate scheduled tasks; Mon = full normal trading day (9:30-4:00 ET).
 
+
+---
+
+## Research — 2026-11-30
+
+### Market Conditions
+Monday pre-market ~5:14 AM ET (10:14 UTC); market closed (`is_open=false`; `next_open=2026-11-30T09:30:00-05:00`). SPY Fri 11/27 close **$728.86** (open $725.88 / high $729.12 / low $719.66 / Alpaca IEX daily bar) = **+1.692% DTD** on the Thanksgiving-truncated half-session = post-PCE/post-Thanksgiving risk-ON snap-back continuation Day 2. 5-session trajectory Fri 11/20 → Fri 11/27: SPY $690.68 → $722.56 → $718.91 → $716.735 → $728.86 = **+5.528% WTD on the explosive post-correction snap-back** = textbook lesson #2 cash-cushion UND week (portfolio +0.466% WTD vs SPY +5.528% WTD = −5.062pp UND WTD). Alpaca account equity pre-mkt **$100,489.26** (micro-reconciled from Fri close $100,518.06 by −$28.80 drift; `balance_asof=2026-11-27`); cash $90,644.76 unchanged. Entering Week 28 Day 1 with **cumulative OP vs SPY +1.913pp since launch** (portfolio +0.518% abs vs SPY −1.395% cum). No major geopolitical overnight shock surfaced in general searches. Post-correction snap-back regime has largely resolved; week ahead's primary binary is NFP Fri 12/4.
+
+### SPY Reference Price
+**Week 28 Monday SPY reference: $728.86 (Fri 11/27 close, Alpaca IEX)** — Mon 11/30 opens vs this basis for the weekly OP measurement window.
+
+### Earnings This Week — Do Not Buy
+General-search earnings calendar for Dec 1-5, 2026 did not return clean 2026 results (mostly 2025 or later-week data). Based on inference from the current roster and my prior-session notes:
+- **DE** — Deere & Co. — Q4 FY26 reported Tue 11/25 BMO (already past); position is clear
+- **COST** — Costco — **Q1 FY27 expected ~Thu 12/11 AMC** (inferred from prior-year Dec 11 release cadence; ~8 TDs out at Mon close = **INSIDE 2wk earnings window = HARD BLOCK on new buys per guardrail "Never buy on earnings announcement day" + lesson entering 7-9 TDs pre-earnings embeds stop-trigger risk**)
+- No V / LLY / MA / MSFT / NVDA earnings this week (V next ~end-Jan; LLY next ~early-Feb; MA next ~end-Jan; MSFT next ~end-Jan; NVDA Q3 FY27 reported 11/17 already digested)
+
+### Macro Events This Week
+- **Mon 12/1:** ISM Manufacturing PMI (Nov) 10:00 AM ET — tier-2
+- **Tue 12/2:** JOLTS (Oct) 10:00 AM ET — tier-2
+- **Wed 12/3:** ADP Employment (Nov) 8:15 AM ET + ISM Services PMI (Nov) 10:00 AM ET — tier-2
+- **Thu 12/4:** Weekly Jobless Claims 8:30 AM ET + Productivity (Q3 final) — tier-2/3
+- **Fri 12/4:** Employment Situation (NFP + UNR Nov) 8:30 AM ET — **TIER-1 BINARY = primary macro event of the week** (BLS confirmed Dec 4 release date)
+- CPI (Nov) falls Thu 12/10 = outside this window
+- Fed: No FOMC meeting this week (next FOMC Dec 15-16 = 11 TDs out = INSIDE 2wk window entering next Monday)
+
+### Watchlist for Tomorrow's Open
+| Symbol | One-Line Thesis | Rev Growth | Moat Type | Analyst Rating | Action |
+|--------|-----------------|------------|-----------|----------------|--------|
+| MA | Payments duopoly post-strong Q3 (+14% rev / EPS +21%); Goldman PT $743 Buy; next earnings ~end-Jan OUTSIDE 2wk | +14% YoY Q3 | Network effects + two-sided scale | Goldman Buy $743 (consensus Buy) | **WATCH — strong fundamentals but cohort-concentration-redundancy w/ V (both payments duopoly) + +6.56% 5-day run $626→$667 = chase-out risk at current $667 vs chase-out ceiling ~$645. Defer-pending (a) cohort-redundancy framework decision, (b) pullback toward $640-650 for clean entry, (c) NFP Fri risk weighting. Half-size execution contingency (lesson xi) would apply if entered at current level.** |
+| MSFT | Azure +48% YoY / commercial RPO $677B +73%; UBS $650 + Citi $680 + Mizuho $640 Buy; consensus ~$603; still below Nov 4 record $555.80 | +18% YoY (Azure +48%) | Cloud switching costs + enterprise lock-in + AI distribution | Buy (14 Strong Buy, 39 Buy, 2 Hold) | **WATCH — AI-cohort lesson #5 cap concern (currently 0 AI-cohort, cap allows ≤3 names ≤15% combined). Post-correction consolidation at $492 (Fri close) down from $555.80 Nov 4 record = ~11% off highs. Next earnings ~end-Jan OUTSIDE 2wk. Defer-pending post-NFP Fri 12/4 regime clarity before committing to first AI-cohort re-entry since October cascade.** |
+| COST | Membership-fee recurring revenue + warehouse scale moat; Oppenheimer $1,160 + BTIG $1,125 Buy; range-bound $1,086-$1,104 last 5d | ~8-10% YoY (sub-15% threshold) | Scale + membership stickiness | Buy (Oppenheimer $1,160) | **SKIP THIS WEEK — Q1 FY27 earnings ~Thu 12/11 INSIDE 2wk HARD BLOCK; also sub-15% revenue growth fails trading-strategy threshold. Revisit post-print mid-December.** |
+| NVDA | Q3 FY27 crushed: rev $115.8B (+103% YoY) / Q4 guide $130B vs $125.1B consensus; Blackwell "off the charts"; AI-compute leader | +103% YoY Q3 | CUDA switching costs + supply-constrained compute | Buy (all major shops) | **WATCH — Post-11/17-earnings extreme volatility: $125 (11/20) → $165 (11/23) → $155 (11/24) → $149 (11/25) → $150 (11/27) = $40 range in 5 sessions on leadership-transition reports (some sources flag Huang succession board statement, unconfirmed). Lesson #5 AI-cohort cap concern. Defer-pending volatility resolution + leadership-transition fact-check + post-NFP regime.** |
+| DE | Deere Q4 FY26 BMO Tue 11/25 — results digestion in progress; ag-equipment cycle bottom thesis | TBD post-print | Brand + dealer network | TBD post-print | **WATCH — need Q4 print digest before re-eval; defer at least 3-5 TDs post-print for consensus update. Not primary candidate this week.** |
+
+### Existing Position Notes
+| Symbol | News | Thesis Still Valid? | Action |
+|--------|------|---------------------|--------|
+| V | Visa stablecoin settlement at ~$3.5B–$20B annualized run rate per conflicting reports; 9 blockchain networks supported since April 2026 pilot expansion; stablecoin-linked card volume +~200% YoY FQ2 2026; Bernstein raised PT to $486 OP (11/13). Fiscal Q4 described as better-than-expected; management optimistic into holidays. No single-name negative surfaced. | **YES — rate-agnostic payments duopoly thesis intact; stablecoin optionality adds positive narrative; +20.98% P&L / +$742.92; cushion 7.37% at Fri close well above all thresholds; next earnings ~end-Jan OUTSIDE 2wk** | **HOLD + mechanical 10% trail; lesson #3 default 10% trail retained despite +15% P&L optional-tightening threshold exceeded** |
+| LLY | Foundayo (orforglipron) approval history April 2026 (50-day review), GLP-1 pill cash price $25-$149/mo with coverage; pipeline studying orforglipron for T2D/OSA/osteoarthritis/hypertension/PAD/SUI. No November-specific LLY news surfaced in general search. Q4 earnings cadence likely early-Feb. | **YES — GLP-1 franchise + oral-GLP-1 differentiator + diversified pipeline moat intact; +19.53% P&L / +$908.60; cushion 4.76% at Fri close well above 2% HARD-WATCH + above Lesson #1 3% trim threshold; next earnings ~early-Feb OUTSIDE 2wk** | **HOLD + mechanical 10% trail; lesson #3 default 10% trail retained despite +15% P&L optional-tightening threshold exceeded** |
+
+### Tomorrow's Watch — 2026-12-01 (Tuesday)
+- **Pre-mkt focus:** overnight tape response to Mon JOLTS/ISM Mfg digestion + any MA/MSFT/NVDA continuation or fade signals from Mon session
+- **Primary execution candidate re-eval:** MA cohort-redundancy framework decision — if V-MA cohort-concentration is permissible (both +20%+ P&L positions in same cohort), MA becomes a near-term execution candidate IF pullback toward chase-out ceiling ~$645; if cohort-concentration is rejected, pivot focus to MSFT/NVDA post-NFP
+- **Trade-slot cap:** 0 of 3 used entering Week 28; full capacity available
+- **>7% intraday cut rule thresholds:** V < $398.60 intraday (~Fri close $429.69 − 7.2%), LLY < $1,294.43 intraday (~Fri close $1,394.10 − 7.1%)
+- **Daily-loss cap trigger:** ~$97,474.58 (pre-mkt equity $100,489.26 × 0.97)
+- **Primary task:** Monitor for cohort-redundancy framework resolution + MA chase-out pullback + NFP Fri 12/4 regime scenario matrix construction
+- **Key risks:** NVDA leadership-transition rumors require primary-source fact-check; NFP Fri remains week's dominant binary
